@@ -1,12 +1,12 @@
 {
   "v": 2,
-  "tick": "2026-12-09T19:00:00.000Z",
-  "coreHash": "12b11167b36e06c6d456a947afdeb86d8c69ece79f4b87d75f549444715213a1",
-  "prevCoreHash": "ef71cd6a07274ebb48dbb4c10d9da37fd4690af837ab0f1efae07e29fcbfd8a6",
+  "tick": "2026-12-09T20:00:00.000Z",
+  "coreHash": "8db4594b8cd3077249a11eafaadf1df0867b7601b2ac9881c6ec6098af384e71",
+  "prevCoreHash": "12b11167b36e06c6d456a947afdeb86d8c69ece79f4b87d75f549444715213a1",
   "signature": {
     "keyId": "1189873e644ebe4df5b8a2628bff33417b8b3648edbea99ab1967a651dadbf45",
     "algorithm": "ECDSA_SHA_256",
-    "value": "MEQCIGYOIEZQ+Ku9uXG9GktVHmBDlUqq+eyY2l4bNxEKKGMmAiBNz5M7W5AOVV6ak2UQzMrNl30i7LV0CNkLox80DDi6oA=="
+    "value": "MEUCIAtMmVW52anng0UE8/R9HwM1B+xsm7OjqnBpfmxAOfWXAiEA82RDKBIX7jFZVedg7ENtnHo/FfFpKxoyLmv5x51kGzE="
   },
   "witnesses": []
 }
