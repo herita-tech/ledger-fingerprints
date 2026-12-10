@@ -1,0 +1,12 @@
+{
+  "v": 2,
+  "tick": "2026-12-10T17:00:00.000Z",
+  "coreHash": "26a3da902fe9f3fd712359d32be85e885fe9ff1fac6d13d16976c7b93c043de4",
+  "prevCoreHash": "b3b8bd0013c92b8e903ad78d0b7fc68447aadfbd54a2d2c2d82cdd373fb3ea98",
+  "signature": {
+    "keyId": "1189873e644ebe4df5b8a2628bff33417b8b3648edbea99ab1967a651dadbf45",
+    "algorithm": "ECDSA_SHA_256",
+    "value": "MEQCIGuV8pRKjl/cLPDyi44tozwrThBmdyy9bpsNZ/Vj3ceyAiAvdUC9Ou7+rvD3t5QQfxUk+6e8ZPeEnZxtkKnssdrN6Q=="
+  },
+  "witnesses": []
+}
